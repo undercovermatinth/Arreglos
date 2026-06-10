@@ -23,7 +23,7 @@
             objeto.Eliminar();
             MostrarDatos(objeto);
 
-            Console.WriteLine("Eliminando");
+            Console.WriteLine("Eliminando B");
             objeto.Eliminar();
             MostrarDatos(objeto);
 
